@@ -1,0 +1,6 @@
+# Rubik's Cube Solver - Kociemba Two-Phase Algorithm
+# No external dependencies required - uses only Python standard library
+
+# Optional: For better performance with large search spaces
+# numpy>=1.20.0  # Uncomment if you want to add numpy-based optimizations
+
