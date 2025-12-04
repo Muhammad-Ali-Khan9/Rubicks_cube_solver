@@ -138,15 +138,6 @@ This is a practical implementation of God's algorithm. For very complex scramble
    - Use pattern databases for better estimates
    - Add parallel search capabilities
 
-## Future Improvements
-
-- [ ] More sophisticated heuristic functions
-- [ ] Pruning tables for faster search
-- [ ] Pattern databases for better distance estimates
-- [ ] Solution optimization (remove redundant moves)
-- [ ] GUI visualization
-- [ ] Progress indicators and statistics
-
 ## References
 
 - [God's Algorithm](https://en.wikipedia.org/wiki/God%27s_algorithm)
